@@ -2,7 +2,7 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 import os
 
-API = "http://127.0.0.1:8000"
+API = os.getenv("API_URL", "http://127.0.0.1:8000")
 
 def send(key):
     return requests.post(f"{API}/refunds", json={"order_id": "A1"},
