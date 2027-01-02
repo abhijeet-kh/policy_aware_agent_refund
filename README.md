@@ -2,7 +2,7 @@
 
 **What happens when an AI agent's refund call times out, but the money has already gone out?**
 
-This is a small demo of an agent that handles refund requests, with safety limits in code and tests for failures. The shop, orders and policy are made up. No real payments happen.
+This is a small demo of an agent that handles refund requests, with safety limits in code and tests for failures. The shop, orders and policy are made up. No real payments happen. Built with AI help, as a learning project.
 
 ## How it works
 
